@@ -39,7 +39,7 @@ Excel
 - stock up, do promotions and plan more for December.
 - customers aged 25-64 make up 86% of revenue. focus more marketing on them.
 - Investigate the poor performance in France and adjust the marketing strategy.
-- Increase sales for accessories since they have the highest revenue.
+- Increase sales for bikes since they have the highest revenue.
 - Investigate or replicate growth pattern between 2014 and 2015.
 
 
